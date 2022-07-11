@@ -1,3 +1,7 @@
+## Branch Name Convention
+- `<type>/<issue-number>-<summary>`
+  - feat/6-new-calandar
+
 ## Git Commit Convention
 
 - Angular commit convention을 따른다.
