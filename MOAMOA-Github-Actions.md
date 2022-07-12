@@ -7,3 +7,4 @@
 
 - PR을 Merge하기 전에 프로젝트를 build
 - "./gradlew test" 수행
+- Github Actions를 Slack과 연동하여 알림
