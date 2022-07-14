@@ -2,7 +2,7 @@
 
 **HTTP request**
 
-```json
+```js
 GET /api/studies?page=0&size=10 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -12,7 +12,7 @@ Host: localhost:8080
 
 **HTTP response**
 
-```json
+```js
 HTTP/1.1 200 OK
 Vary: Origin
 Vary: Access-Control-Request-Method
@@ -41,7 +41,7 @@ Content-Length: 47
 
 **HTTP request**
 
-```json
+```js
 GET /api/studies/search?title=java&page=0&size=10 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -51,7 +51,7 @@ Host: localhost:8080
 
 **HTTP response**
 
-```json
+```js
 HTTP/1.1 200 OK
 Vary: Origin
 Vary: Access-Control-Request-Method
@@ -80,7 +80,7 @@ Content-Length: 47
 
 **HTTP request**
 
-```json
+```js
 GET /api/studies/search?title=java&page=0&size=10&tag=4&tag=java HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -90,7 +90,7 @@ Host: localhost:8080
 
 **HTTP response**
 
-```json
+```js
 HTTP/1.1 200 OK
 Vary: Origin
 Vary: Access-Control-Request-Method
@@ -119,7 +119,7 @@ Content-Length: 47
 
 **HTTP request**
 
-```json
+```js
 GET /api/tags?tag-name=ja HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -129,7 +129,7 @@ Host: localhost:8080
 
 **HTTP response**
 
-```json
+```js
 HTTP/1.1 200 OK
 Vary: Origin
 Vary: Access-Control-Request-Method
@@ -158,7 +158,7 @@ Content-Length: 47
 
 **HTTP request**
 
-```json
+```js
 GET /api/studies/{study-id} HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -168,7 +168,7 @@ Host: localhost:8080
 
 **HTTP response**
 
-```json
+```js
 HTTP/1.1 200 OK
 Vary: Origin
 Vary: Access-Control-Request-Method
@@ -218,7 +218,7 @@ Content-Length: 47
 
 **HTTP request**
 
-```json
+```js
 GET /api/studies/{study-id}/review HTTP/1.1
 Content-Type: application/json
 Accept: application/json
@@ -228,7 +228,7 @@ Host: localhost:8080
 
 **HTTP response**
 
-```json
+```js
 {
   "reviews": [
     {
