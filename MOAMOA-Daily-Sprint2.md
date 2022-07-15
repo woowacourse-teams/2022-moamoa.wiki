@@ -146,8 +146,43 @@
 # 7월 15일
 
 ## 어제 한 일
+
 - 로그인 기능 구현(깃허브 프로필 정보 조회, 사용자 정보 DB 저장, 토큰 발급)
+  -> AccessToken 가지고 프로필 정보 조회해와서 사용자가 없으면 저장하고 있으면 갱신하도록 구현
+  -> Github Username 가지고 토큰 발급 (username 변경 가능하므로 id로 변경 필요)
+
+- 태그를 통해 필터링해서 검색하기
+  -> 각자 구현해와 봤음
+  -> 1:N - N:1 & Querydsl 사용해서 구현
+  -> JPA 없이 순수 sql로 구현
+  -> OR 조건에 대한 고민 필요
+
+- 태태: 태그 조회랑 태그 검색 구현
+- 병민: 모집중과 모집완료 구분, Mocking 서버를 통해서 동적인 페이지 구현 완료(markdown으로 보여지기)
 
 ## 오늘 해야할 일
-- 회고 (오후 5시 ~ 6시)
-- 포수타
+
+- 회고 (오후 5 ~ 6시)
+- 포수타 (오후 2시 ~ 2:30)
+- DB 테이블 재설계
+- 태그(필터) 관련해서 역할 분할&조정 필요
+- 태태: 태그 조회랑 태그 검색 UI 및 로직 수정
+
+## 기타
+
+- [필터링 AND, OR](https://github.com/woowacourse-teams/2022-moamoa/discussions/61)
+
+**태그 조회 및 검색**
+
+  `/api/tags?tag-name=ja&category=1`
+  - 기수(generation) : 1
+  - 분야(area) : 2
+  - 태그(tag) : 3
+
+  ex) area AND tag
+  ex) area OR area
+  ex) area OR area AND tag
+
+**태그를 통한 검색**
+
+  `/api/studies/search?title=java&page=0&size=10&generation=1&generation=2&area=2`
