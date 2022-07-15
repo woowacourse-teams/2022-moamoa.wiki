@@ -1,1 +1,14 @@
-Welcome to the 2022-moamoa wiki!
+Index
+
+- [소개페이지](https://github.com/woowacourse-teams/2022-moamoa/wiki/MOAMOA)
+- [프로젝트 목표](https://github.com/woowacourse-teams/2022-moamoa/wiki/MOAMOA-Team-Goal)
+- [모아모아 기능 목록](https://github.com/woowacourse-teams/2022-moamoa/wiki/MOAMOA-Features)
+- [API 디테일](https://github.com/woowacourse-teams/2022-moamoa/wiki/MOAMOA-API-details)
+- [브랜치 전략](https://github.com/woowacourse-teams/2022-moamoa/wiki/MOAMOA-Branch-Strategy)
+- [컨벤션](https://github.com/woowacourse-teams/2022-moamoa/wiki/MOAMOA-Convention)
+- [개발 문화](https://github.com/woowacourse-teams/2022-moamoa/wiki/MOAMOA-Culture)
+- 데일리 히스토리
+  - [스프린트 1 (2022.06.29 ~ 2022.07.08)](https://github.com/woowacourse-teams/2022-moamoa/wiki/MOAMOA-Daily-Sprint1)
+  - [스프린트 2 (2022.07.11 ~ 2022.07.22)](https://github.com/woowacourse-teams/2022-moamoa/wiki/MOAMOA-Daily-Sprint2)
+- [스프린트 히스토리](https://github.com/woowacourse-teams/2022-moamoa/wiki/MOAMOA-Sprint)
+
