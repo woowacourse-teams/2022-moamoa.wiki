@@ -115,12 +115,12 @@ Content-Length: 47
 
 ---
 
-## 태그 목록 조회 & 검색
+## 필터 목록 조회 & 검색
 
 **HTTP request**
 
 ```js
-GET /api/tags?tag-name=ja&category=1 HTTP/1.1
+GET /api/filters?name=ja&category=1 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
@@ -138,14 +138,22 @@ Content-Type: application/json
 Content-Length: 47
 
 {
-  "tags": [
+  "filters": [
     {
       "id": 1,
-      "tagName": "java"
+      "name": "java",
+      "category" : {
+        "id": 1,
+        "name": "tag"
+      }
     },
     {
       "id": 2,
-      "tagName": "javascript"
+      "name": "javascript",
+      "category" : {
+        "id": 1,
+        "name": "tag"
+      }
     },
     ...
   ]
