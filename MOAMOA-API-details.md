@@ -201,6 +201,7 @@ Content-Length: 47
     "members": [
       {
         "id": 1,
+        "github_id": 20, 
         "username": "tco0427",
         "profile_image": "https://34.435.136.13:8081/images/profile/132",
         "profile_url": "https://github.com/user/1324"
@@ -243,6 +244,7 @@ Host: localhost:8080
       "id": 1,
       "member": {
         "id": 1,
+        "github_id": 20, 
         "username": "tco0427",
         "profile_image": "https://34.435.136.13:8081/images/profile/132",
         "profile_url": "https://github.com/user/1324"
