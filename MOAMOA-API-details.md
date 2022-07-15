@@ -200,11 +200,10 @@ Content-Length: 47
     "owner": "jaejae-yoo",
     "members": [
       {
-        "id": 1,
-        "github_id": 20, 
+        "id": 20, 
         "username": "tco0427",
-        "profile_image": "https://34.435.136.13:8081/images/profile/132",
-        "profile_url": "https://github.com/user/1324"
+        "profileImage": "https://34.435.136.13:8081/images/profile/132",
+        "profileUrl": "https://github.com/user/1324"
       }
     ],
     "tags": [
@@ -243,14 +242,13 @@ Host: localhost:8080
     {
       "id": 1,
       "member": {
-        "id": 1,
-        "github_id": 20, 
+        "id": 20, //github_id 
         "username": "tco0427",
-        "profile_image": "https://34.435.136.13:8081/images/profile/132",
-        "profile_url": "https://github.com/user/1324"
+        "profileImage": "https://34.435.136.13:8081/images/profile/132",
+        "profileUrl": "https://github.com/user/1324"
       },
-      "created_at": "2022-07-04",
-      "updated_at": "",
+      "createdAt": "2022-07-04",
+      "updatedAt": "",
       "content": "짱구론이 운영하는 java스터디 너무 유익했습니다. 감사합니다~~"
     },
   ]
