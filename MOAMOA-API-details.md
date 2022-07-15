@@ -120,7 +120,7 @@ Content-Length: 47
 **HTTP request**
 
 ```js
-GET /api/tags?tag-name=ja HTTP/1.1
+GET /api/tags?tag-name=ja&category=1 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
