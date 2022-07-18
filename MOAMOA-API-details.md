@@ -224,10 +224,11 @@ Content-Length: 47
 
 ## 스터디 후기
 
+### 전체 조회
 **HTTP request**
 
 ```js
-GET /api/studies/{study-id}/review HTTP/1.1
+GET /api/studies/{study-id}/reviews HTTP/1.1
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
@@ -251,8 +252,41 @@ Host: localhost:8080
       "updatedAt": "",
       "content": "짱구론이 운영하는 java스터디 너무 유익했습니다. 감사합니다~~"
     },
-  ]
+  ],
+  "totalResults": 20,
 }
 ```
 
+### 일정 개수만 조회
+**HTTP request**
 
+```js
+GET /api/studies/{study-id}/review?size={6} HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+```
+
+**HTTP response**
+
+```js
+{
+  "reviews": [
+    {
+      "id": 1,
+      "member": {
+        "id": 20, //github_id 
+        "username": "tco0427",
+        "profileImage": "https://34.435.136.13:8081/images/profile/132",
+        "profileUrl": "https://github.com/user/1324"
+      },
+      "createdAt": "2022-07-04",
+      "updatedAt": "",
+      "content": "짱구론이 운영하는 java스터디 너무 유익했습니다. 감사합니다~~"
+    },
+    ...6개
+  ],
+  "totalResults": 20, // 이거는 전체 review의 개수입니다
+}
+```
