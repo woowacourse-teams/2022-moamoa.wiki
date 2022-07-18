@@ -189,3 +189,13 @@
 **태그를 통한 검색**
 
   `/api/studies/search?title=java&page=0&size=10&generation=1&generation=2&area=2`
+
+- - -
+
+# 7월 18일
+
+## 어제 한 일
+- 
+
+## 오늘 해야할 일
+- 2-1 sprint 할 일 리스트업
