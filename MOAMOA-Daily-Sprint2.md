@@ -216,4 +216,8 @@
 - 충돌(Conflict) 해결하기
 - 백엔드는 서로 코드리뷰
   -> 구현 내용이 많아서 매주 월요일날 1시간 ~ 2시간 정도 서로 리뷰하는 시간을 가질 필요성이 있음
-- `2-2 sprint` 동안 할 일 리스트업
+- `2-2 sprint` 동안 할 일 리스트업 및 `용어 정리`
+  ![KakaoTalk_Photo_2022-07-18-14-51-14](https://user-images.githubusercontent.com/57028386/179451919-ae0681c9-3664-43ea-95ba-c9155270b648.jpeg)
+  ![KakaoTalk_Photo_2022-07-18-14-55-15](https://user-images.githubusercontent.com/57028386/179452254-dbe8b8ec-104a-41ad-9bdb-54d9c2f4ba00.jpeg)
+
+   
