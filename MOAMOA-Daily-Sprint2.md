@@ -90,6 +90,7 @@
 - 레벨3 특강 듣기
   주제: 신입 개발자에게 필요한 역량과 개발자의 성장
 - 필요 데이터 정하기 + DB 테이블 설계 (백엔드끼리)
+  ![KakaoTalk_Photo_2022-07-18-14-14-53](https://user-images.githubusercontent.com/57028386/179449094-388677de-1d46-4a02-bdd0-a1d3aecfc66a.jpeg)
 - AWS 아이디 설정하기
 
 ---
