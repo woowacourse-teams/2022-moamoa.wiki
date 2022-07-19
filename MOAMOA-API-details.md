@@ -298,8 +298,8 @@ Host: localhost:8080
 }
 ```
 
-### 로그인
-#### HTTP request
+## 로그인
+### HTTP request
 ```
 GET /api/login/token?code=dummy-code HTTP/1.1
 Content-Type: application/json
@@ -321,4 +321,45 @@ Content-Length: 47
 {
   token : djsaljdlajlkdaljadjlaj
 }
+```
+
+---
+
+## 스터디 생성
+
+**HTTP request**
+
+```js
+POST /api/studies HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+Authorization: Bearer XXXXXXXX
+
+{
+  "study": {
+    "title": "Java 스터디",
+    "excerpt": "자바를 공부하는 스터디입니다",
+    "thumbnail": "image url",
+    "description": "스터디 상세 설명입니다",
+    "maxMemberCount": 10, // 수용 가능한 인원수
+    "deadline": "2022-07-12",
+    "startDate": "2022-07-12",
+    "endDate": "2022-07-12",
+    "tagIds": [1, 2, 3]
+  }
+}
+```
+
+**HTTP response**
+
+```js
+HTTP/1.1 201 Created
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Content-Type: application/json
+Content-Length: 47
+Location: /api/studies/{study-id}
 ```
