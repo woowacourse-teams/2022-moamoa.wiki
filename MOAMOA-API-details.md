@@ -120,7 +120,7 @@ Content-Length: 47
 **HTTP request**
 
 ```js
-GET /api/filters?name=ja&category=1 HTTP/1.1
+GET /api/tags?name=ja&category=1 HTTP/1.1
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
@@ -138,7 +138,7 @@ Content-Type: application/json
 Content-Length: 47
 
 {
-  "filters": [
+  "tags": [
     {
       "id": 1,
       "shortName": "JS",
