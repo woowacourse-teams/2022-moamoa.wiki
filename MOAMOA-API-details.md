@@ -141,20 +141,20 @@ Content-Length: 47
   "tags": [
     {
       "id": 1,
-      "shortName": "JS",
-      "fullName": "자바스크립트",
+      "name": "JS",
+      "description": "자바스크립트",
       "category" : {
         "id": 3,
-        "name": "tag"
+        "name": "subject"
       }
     },
     {
       "id": 2,
-      "shortName": "Java",
-      "fullName": "자바",
+      "name": "Java",
+      "description": "자바",
       "category" : {
         "id": 3,
-        "name": "tag"
+        "name": "subject"
       }
     },
     ...
