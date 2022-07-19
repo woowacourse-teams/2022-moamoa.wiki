@@ -192,14 +192,19 @@ Content-Length: 47
     "title": "Java 스터디",
     "excerpt": "자바를 공부하는 스터디입니다",
     "thumbnail": "image url",
-    "status": "open",
+    "status": "OPEN",
     "description": "스터디 상세 설명입니다",
-    "current_member_count": 3, // 현재 스터디 인원수
-    "max_member_count": 10, // 수용 가능한 인원수
+    "currentMemberCount": 3, // 현재 스터디 인원수
+    "maxMemberCount": 10, // 수용 가능한 인원수
     "deadline": "2022-07-12",
-    "start_date": "2022-07-12",
-    "end_date": "2022-07-12",
-    "owner": "jaejae-yoo",
+    "startDate": "2022-07-12",
+    "endDate": "2022-07-12",
+    "owner": {
+      "id" : 10,
+      "username" : "jaejae-yoo",
+      "profileImage" : "images/123",
+      "profileUrl" : "https://github.com/user/jaejae-yoo"
+     },
     "members": [
       {
         "id": 20, 
