@@ -302,3 +302,18 @@ Accept: application/json
 Content-Length: 35
 Host: localhost:8080
 ```
+
+**HTTP response**
+
+```js
+HTTP/1.1 200 OK
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Content-Type: application/json
+Content-Length: 47
+
+{
+  token : djsaljdlajlkdaljadjlaj
+}
+```
