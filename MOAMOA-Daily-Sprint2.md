@@ -191,7 +191,7 @@
 
   `/api/studies/search?title=java&page=0&size=10&generation=1&generation=2&area=2`
 
-- - -
+---
 
 # 7월 18일
 
@@ -222,7 +222,7 @@
   ![KakaoTalk_Photo_2022-07-18-18-34-11 002](https://user-images.githubusercontent.com/57028386/179484099-92979ef2-06a7-4191-b980-fd69eff3241b.jpeg)
   ![KakaoTalk_Photo_2022-07-18-18-34-11 001](https://user-images.githubusercontent.com/57028386/179484121-7acb47ff-32e5-4dbb-b792-9950e128684a.jpeg)
 
- - - -
+---
 
 # 7월 19일
 
@@ -237,4 +237,19 @@
 - 프론트: 코드리뷰 및 머지, 스터디 개설, 로그인
 - 모집기간에 대한 비즈니스 로직 구체화 회의 진행
   ![KakaoTalk_Photo_2022-07-19-17-50-52](https://user-images.githubusercontent.com/57028386/179709707-eea796aa-5aa4-4c54-bdca-9b36004c6758.jpeg)
+
+---
+
+# 7월 20일
+
+## 어제 진행 사항
+- 백엔드
+  - 이전에 코드리뷰한 내용 모두 Merge 완료
+  - [DB 테이블과 JPA 엔티티 매핑 회의](https://github.com/woowacourse-teams/2022-moamoa/discussions/79)
+  - 새로운 기능 요구사항인 `스터디 개설`, `스터디 디테일 조회` 를 위한 엔티티 매핑 (Study)
+
+## 오늘 진행할 사항
+- 백엔드
+  - `스터디 디테일 조회` 구현
+  - `스터디 개설` 구현
   
