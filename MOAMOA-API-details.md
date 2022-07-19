@@ -345,9 +345,9 @@ Authorization: Bearer XXXXXXXX
     "thumbnail": "image url",
     "description": "스터디 상세 설명입니다",
     "maxMemberCount": 10, // 수용 가능한 인원수
-    "enrollmentEndDate": "2022-07-12",
+    "enrollmentEndDate": "2022-07-12", // nullable
     "startDate": "2022-07-12",
-    "endDate": "2022-07-12",
+    "endDate": "2022-07-12",  // nullable
     "tagIds": [1, 2, 3]
   }
 }
