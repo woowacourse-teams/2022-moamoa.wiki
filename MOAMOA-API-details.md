@@ -141,17 +141,19 @@ Content-Length: 47
   "filters": [
     {
       "id": 1,
-      "name": "java",
+      "shortName": "JS",
+      "fullName": "자바스크립트",
       "category" : {
-        "id": 1,
+        "id": 3,
         "name": "tag"
       }
     },
     {
       "id": 2,
-      "name": "javascript",
+      "shortName": "Java",
+      "fullName": "자바",
       "category" : {
-        "id": 1,
+        "id": 3,
         "name": "tag"
       }
     },
