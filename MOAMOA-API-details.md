@@ -196,7 +196,8 @@ Content-Length: 47
     "description": "스터디 상세 설명입니다",
     "currentMemberCount": 3, // 현재 스터디 인원수
     "maxMemberCount": 10, // 수용 가능한 인원수
-    "deadline": "2022-07-12",
+    "createdAt" : "2022-07-12",
+    "enrollmentEndDate": "2022-07-12",
     "startDate": "2022-07-12",
     "endDate": "2022-07-12",
     "owner": {
@@ -344,7 +345,7 @@ Authorization: Bearer XXXXXXXX
     "thumbnail": "image url",
     "description": "스터디 상세 설명입니다",
     "maxMemberCount": 10, // 수용 가능한 인원수
-    "deadline": "2022-07-12",
+    "enrollmentEndDate": "2022-07-12",
     "startDate": "2022-07-12",
     "endDate": "2022-07-12",
     "tagIds": [1, 2, 3]
