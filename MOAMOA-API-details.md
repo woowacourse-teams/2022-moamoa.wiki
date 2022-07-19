@@ -292,3 +292,13 @@ Host: localhost:8080
   "totalResults": 20, // 이거는 전체 review의 개수입니다
 }
 ```
+
+### 로그인
+#### HTTP request
+```
+GET /api/login/token?code=dummy-code HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+```
