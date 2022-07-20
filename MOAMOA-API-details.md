@@ -210,8 +210,8 @@ Content-Length: 47
       {
         "id": 20, 
         "username": "tco0427",
-        "profileImage": "https://34.435.136.13:8081/images/profile/132",
-        "profileUrl": "https://github.com/user/1324"
+        "profileImage": "https://image,
+        "profileUrl": "github.com"
       }
     ],
     "tags": [
