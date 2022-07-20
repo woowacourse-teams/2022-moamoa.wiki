@@ -210,7 +210,7 @@ Content-Length: 47
       {
         "id": 20, 
         "username": "tco0427",
-        "profileImage": "https://image,
+        "imageUrl": "https://image,
         "profileUrl": "github.com"
       }
     ],
@@ -253,7 +253,7 @@ Host: localhost:8080
       "member": {
         "id": 20, //github_id 
         "username": "tco0427",
-        "profileImage": "https://34.435.136.13:8081/images/profile/132",
+        "imageUrl": "https://34.435.136.13:8081/images/profile/132",
         "profileUrl": "https://github.com/user/1324"
       },
       "createdAt": "2022-07-04",
@@ -286,7 +286,7 @@ Host: localhost:8080
       "member": {
         "id": 20, //github_id 
         "username": "tco0427",
-        "profileImage": "https://34.435.136.13:8081/images/profile/132",
+        "imageUrl": "https://34.435.136.13:8081/images/profile/132",
         "profileUrl": "https://github.com/user/1324"
       },
       "createdAt": "2022-07-04",
