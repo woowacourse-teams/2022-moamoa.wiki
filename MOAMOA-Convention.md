@@ -6,11 +6,6 @@
   - ex) feat: login기능 구현
   - type종류: `['build', 'chore', 'ci', 'docs', 'feat', 'fix', 'perf', 'refactor', 'revert', 'style', 'test']`
 
-### PR Squash Merge Commit Convention
-- `<type>[<FE|BE|설정|문서>]: <PR Title>`
-  - ex) `feat[FE]: 로그인 기능을 추가했다 (#<pr-number>)`
-    - #pr-number는 자동으로 생성된다
-
 ## Branch Name Convention
 - `<type>/<issue-number>-<summary>`
   - feat/6-new-calandar
