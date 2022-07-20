@@ -339,17 +339,15 @@ Host: localhost:8080
 Authorization: Bearer XXXXXXXX
 
 {
-  "study": {
-    "title": "Java 스터디",
-    "excerpt": "자바를 공부하는 스터디입니다",
-    "thumbnail": "image url",
-    "description": "스터디 상세 설명입니다",
-    "maxMemberCount": 10, // 수용 가능한 인원수 // nullable
-    "enrollmentEndDate": "2022-07-12", // nullable
-    "startDate": "2022-07-12",
-    "endDate": "2022-07-12",  // nullable
-    "tagIds": [1, 2, 3] // []
-  }
+  "title": "Java 스터디",
+  "excerpt": "자바를 공부하는 스터디입니다",
+  "thumbnail": "image url",
+  "description": "스터디 상세 설명입니다",
+  "maxMemberCount": 10, // 수용 가능한 인원수 // nullable
+  "enrollmentEndDate": "2022-07-12", // nullable
+  "startDate": "2022-07-12",
+  "endDate": "2022-07-12",  // nullable
+  "tagIds": [1, 2, 3] // []
 }
 ```
 
