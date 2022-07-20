@@ -81,7 +81,7 @@ Content-Length: 47
 **HTTP request**
 
 ```js
-GET /api/studies/search?title=java&page=0&size=10&generation=4&tag=java HTTP/1.1
+GET /api/studies/search?title=java&page=0&size=10&generation=2&area=3&subject=1 HTTP/1.1 // 4기, BE, Java
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
