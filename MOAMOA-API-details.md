@@ -203,7 +203,7 @@ Content-Length: 47
     "owner": {
       "id" : 2,
       "username" : "jaejae-yoo",
-      "profileImage" : "images/123",
+      "imageUrl" : "images/123",
       "profileUrl" : "https://github.com/user/jaejae-yoo"
      },
     "members": [
@@ -217,11 +217,11 @@ Content-Length: 47
     "tags": [
       {
         "id": 1,
-        "tagName": "spring",
+        "name": "spring",
       },
       {
         "id": 2,
-        "tagName": "java",
+        "name": "java",
       }
     ]
   }
