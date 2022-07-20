@@ -201,7 +201,7 @@ Content-Length: 47
     "startDate": "2022-07-12",
     "endDate": "2022-07-12",
     "owner": {
-      "id" : 10,
+      "id" : 2,
       "username" : "jaejae-yoo",
       "profileImage" : "images/123",
       "profileUrl" : "https://github.com/user/jaejae-yoo"
