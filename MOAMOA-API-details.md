@@ -287,8 +287,8 @@ Host: localhost:8080
         "imageUrl": "https://34.435.136.13:8081/images/profile/132",
         "profileUrl": "https://github.com/user/1324"
       },
-      "createdAt": "2022-07-04",
-      "updatedAt": "",
+      "createdDate": "2022-07-04",
+      "lastModifiedDate": "",
       "content": "짱구론이 운영하는 java스터디 너무 유익했습니다. 감사합니다~~"
     },
     ...6개
