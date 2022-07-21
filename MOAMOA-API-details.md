@@ -187,7 +187,7 @@ Content-Type: application/json
 Content-Length: 47
 
 {
-  "id": 1,
+    "id": 1,
     "title": "Java 스터디",
     "excerpt": "자바를 공부하는 스터디입니다",
     "thumbnail": "image url",
