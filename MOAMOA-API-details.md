@@ -300,7 +300,7 @@ Host: localhost:8080
 ```
 
 ## 로그인
-### HTTP request
+**HTTP request**
 ```
 POST /api/login/token?code=Athorization-code HTTP/1.1
 Content-Type: application/json
