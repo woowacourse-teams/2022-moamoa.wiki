@@ -267,7 +267,7 @@ Host: localhost:8080
 **HTTP request**
 
 ```js
-GET /api/studies/{study-id}/review?size={6} HTTP/1.1
+GET /api/studies/{study-id}/reviews?size={6} HTTP/1.1
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
