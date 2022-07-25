@@ -46,6 +46,11 @@
     - [[BE] issue50: 로그인 기능 리팩터링](https://github.com/woowacourse-teams/2022-moamoa/pull/115)
     - [[BE] issue113: 스터디 필터를 통한 조회 리팩토링](https://github.com/woowacourse-teams/2022-moamoa/pull/121)
 
+- 프론트
+  - `스터디룸` 에 대한 회의 진행
+  - 코드리뷰
+    - [[FE] issue94: 스터디 개설 페이지 구현](https://github.com/woowacourse-teams/2022-moamoa/pull/117)
+
 ## 오늘 할 일
 
 ## 기타
