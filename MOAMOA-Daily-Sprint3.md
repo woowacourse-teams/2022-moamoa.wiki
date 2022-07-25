@@ -33,12 +33,24 @@
 
 # 7월 26일
 
-### 어제 한 일
+## 어제 한 일
+
+- 전체
+  - 스프린트 3-1 에 할 사용자 스토리 정리 및 스토리 포인트 산출
+    ![KakaoTalk_Photo_2022-07-26-08-11-37](https://user-images.githubusercontent.com/57028386/180889901-57580001-b81f-4c98-ac6d-da329557d20e.jpeg)
+
+
+- 백엔드
+  - 코드리뷰
+    - [[BE] issue114: 전반적인 리팩토링](https://github.com/woowacourse-teams/2022-moamoa/pull/112)
+    - [[BE] issue50: 로그인 기능 리팩터링](https://github.com/woowacourse-teams/2022-moamoa/pull/115)
+    - [[BE] issue113: 스터디 필터를 통한 조회 리팩토링](https://github.com/woowacourse-teams/2022-moamoa/pull/121)
+
+## 오늘 할 일
+
+## 기타
+
 - 참여한 스터디 목록 조회
     - 스터디 진행 상태를 **OPEN, IN PROGRESS, DONE** 세 가지의 상태로 가지고 간다.
     - 프론트에서 IN PROGRESS와 DONE인 경우, 스터디 홈 화면에서 **모집 완료**로 보여 주어야 한다. 
     - **스터디 활동 중 / 종료**인 경우를 리스트로 각각 나눠서 응답을 주는 것이 좋을지 ? 
-
-
-
-### 완료한 요구사항
