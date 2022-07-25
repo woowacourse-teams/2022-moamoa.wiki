@@ -386,6 +386,28 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Content-Length: 47
+
+{
+    "id": 1,
+    "title": "Java 스터디",
+    "status": "IN_PROGRESS",
+    "startDate": "2022-07-12",
+    "endDate": "2022-07-12",
+    "owner": {
+      "id" : 2,
+      "username" : "jaejae-yoo",
+     },
+    "tags": [
+      {
+        "id": 1,
+        "name": "spring",
+      },
+      {
+        "id": 2,
+        "name": "java",
+      }
+    ]
+}
 ```
 
 Location: /api/studies/{study-id}
