@@ -360,3 +360,32 @@ Content-Type: application/json
 Content-Length: 47
 Location: /api/studies/{study-id}
 ```
+
+---
+## 참여한 스터디 목록 조회
+
+**HTTP request**
+
+```js
+GET /api/studies/me HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+Authorization: Bearer XXXXXXXX
+
+
+```
+
+**HTTP response**
+
+```js
+HTTP/1.1 201 Created
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Content-Type: application/json
+Content-Length: 47
+```
+
+Location: /api/studies/{study-id}
