@@ -48,14 +48,28 @@
 
 - 프론트
   - `스터디룸` 에 대한 회의 진행
+    - [Figma](https://www.figma.com/file/RfB7i6n7bkIPkGqENAFJrQ/moamoa?node-id=0%3A1)
   - 코드리뷰
     - [[FE] issue94: 스터디 개설 페이지 구현](https://github.com/woowacourse-teams/2022-moamoa/pull/117)
+  - 자동 배포 (Github Actions & Node Express Server의 Bash script 붙여서)
 
 ## 오늘 할 일
+
+- 프론트 사용자 스토리 담당자 지정
+  -> 백엔드랑 API 명세 결정
+- [Spring Scheduler](https://github.com/woowacourse-teams/2022-moamoa/discussions/123)
+  -> 특정 시간과 연관있는 테스트를 어떻게 할까?
+  -> `@Scheduled` 와 같이 프레임워크가 제공하는 기능은 믿고 가야하지 않을까?
 
 ## 기타
 
 - 참여한 스터디 목록 조회
-    - 스터디 진행 상태를 **OPEN, IN PROGRESS, DONE** 세 가지의 상태로 가지고 간다.
-    - 프론트에서 IN PROGRESS와 DONE인 경우, 스터디 홈 화면에서 **모집 완료**로 보여 주어야 한다. 
-    - **스터디 활동 중 / 종료**인 경우를 리스트로 각각 나눠서 응답을 주는 것이 좋을지 ? 
+  - `스터디 모집 상태`를 **RECRUITMENT_START, RECRUITMENT_END**
+  - `스터디 진행 상태`를 **PREPARE, IN_PROGRESS, DONE** 세 가지의 상태로 가지고 간다.
+    - PREPARING : 스터디 모집 종료 이후 진행 이전까지의 상태
+    - IN_PROGRESS : 스터디 진행 상태
+    - DONE : 스터디 종료 상태
+  - 프론트에서 `RECRUITMENT_END`인 경우, 스터디 홈 화면에서 **모집 완료**로 보여 주어야 한다. 
+  - **스터디 시작 전 / 활동 중 / 종료**인 경우를 리스트로 각각 나눠서 응답을 주는 것이 좋을지 ? 
+    -> 지금은 전체로 조회
+    -> 나중에 페이징 처리가 추가된다면 각 상태별로 API 호출
