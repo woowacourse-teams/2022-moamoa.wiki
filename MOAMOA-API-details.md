@@ -406,7 +406,6 @@ Content-Length: 47
            "id": 1,
            "name": "Network",
           }
-        ...
        ]
      ...
      }
