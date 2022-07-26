@@ -391,7 +391,7 @@ Content-Length: 47
   "studies" : [ 
      {
        "id": 1,
-       "title": "Network 스터디",
+       "title": "Java 스터디",
        "studyStatus" : "IN_PROGRESS",
        "currentMemberCount": 3,
        "maxMemberCount" : 10, 
@@ -405,8 +405,8 @@ Content-Length: 47
        },
        "tags": [
           {
-           "id": 1,
-           "name": "Network",
+           "id": 5,
+           "name": "Java",
           }
        ]
        ...
