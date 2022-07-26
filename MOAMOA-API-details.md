@@ -412,7 +412,7 @@ Content-Length: 47
    ],
    "close" : [
      "studies" : [
-        "id": 1,
+        "id": 2,
         "title": "운영체제 스터디",
         "startDate": "2022-07-24",
         "endDate": "2022-08-28",
@@ -424,7 +424,7 @@ Content-Length: 47
         },
         "tags": [
           {
-            "id": 1,
+            "id": 2,
             "name": "OS",
           }
           ...
