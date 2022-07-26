@@ -389,26 +389,26 @@ Content-Length: 47
 
 {
    "inProgress" : [
-	   "studies" : [
-        "id": 1,
-        "title": "Network 스터디",
-        "startDate": "2022-07-26",
-        "endDate": "2022-08-26",
-        "owner": {
-          "id" : 2,
-          "username" : "jaejae-yoo",
-          "imageUrl" : "images/123",
-          "profileUrl" : "https://github.com/user/jaejae-yoo"
-        },
-        "tags": [
-          {
-            "id": 1,
-            "name": "Network",
-          }
+	"studies" : [
+          "id": 1,
+          "title": "Network 스터디",
+          "startDate": "2022-07-26",
+          "endDate": "2022-08-26",
+          "owner": {
+            "id" : 2,
+            "username" : "jaejae-yoo",
+            "imageUrl" : "images/123",
+            "profileUrl" : "https://github.com/user/jaejae-yoo"
+          },
+          "tags": [
+            {
+              "id": 1,
+              "name": "Network",
+            }
           ...
-        ]
+          ]
         ...
-     ]
+       ]
    ],
    "close" : [
      "studies" : [
