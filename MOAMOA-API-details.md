@@ -367,7 +367,7 @@ Location: /api/studies/{study-id}
 **HTTP request**
 
 ```js
-GET /api/studies/me HTTP/1.1
+GET /api/my/study HTTP/1.1
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
