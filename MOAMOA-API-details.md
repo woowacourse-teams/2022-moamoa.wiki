@@ -437,7 +437,6 @@ HTTP/1.1 200 Ok
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
-Location: /api/studies/{study-id}
 Content-Type: application/json
 Content-Length: 47
 ```
