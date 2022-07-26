@@ -388,25 +388,50 @@ Content-Type: application/json
 Content-Length: 47
 
 {
-    "id": 1,
-    "title": "Java 스터디",
-    "status": "IN_PROGRESS",
-    "startDate": "2022-07-12",
-    "endDate": "2022-07-12",
-    "owner": {
-      "id" : 2,
-      "username" : "jaejae-yoo",
-     },
-    "tags": [
-      {
+   "inProgress" : [
+	   "studies" : [
         "id": 1,
-        "name": "spring",
-      },
-      {
-        "id": 2,
-        "name": "java",
-      }
-    ]
+        "title": "Network 스터디",
+        "startDate": "2022-07-26",
+        "endDate": "2022-08-26",
+        "owner": {
+          "id" : 2,
+          "username" : "jaejae-yoo",
+          "imageUrl" : "images/123",
+          "profileUrl" : "https://github.com/user/jaejae-yoo"
+        },
+        "tags": [
+          {
+            "id": 1,
+            "name": "Network",
+          }
+          ...
+        ]
+        ...
+     ]
+   ],
+   "close" : [
+     "studies" : [
+        "id": 1,
+        "title": "운영체제 스터디",
+        "startDate": "2022-07-24",
+        "endDate": "2022-08-28",
+        "owner": {
+          "id" : 2,
+          "username" : "jaejae-yoo",
+          "imageUrl" : "images/123",
+          "profileUrl" : "https://github.com/user/jaejae-yoo"
+        },
+        "tags": [
+          {
+            "id": 1,
+            "name": "OS",
+          }
+          ...
+        ]
+        ...
+     ]
+   ]
 }
 ```
 
