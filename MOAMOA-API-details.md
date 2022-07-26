@@ -394,7 +394,7 @@ Content-Length: 47
        "title": "Network 스터디",
        "startDate": "2022-07-26",
        "endDate": "2022-08-26",
-       "studyStatus" : IN_PROGRESS,
+       "studyStatus" : "IN_PROGRESS",
        "owner": {
          "id" : 2,
          "username" : "jaejae-yoo",
@@ -402,7 +402,7 @@ Content-Length: 47
          "profileUrl" : "https://github.com/user/jaejae-yoo"
        },
        "tags": [
-         {
+          {
            "id": 1,
            "name": "Network",
           }
