@@ -107,12 +107,31 @@
 # 7월 28일
 
 ## 어제 한 일
-- 내가 참여한 스터디 조회 기능 완료
+
+- BE : 내가 참여한 스터디 조회 기능 완료
+- BE : 스터디 참여 기능 구현 완료 (인수테스트)
+- BE : 후기 작성하기 기능 구현 완료
+- BE : 이슈 해결
+- `@Scheduled(cron = "0 0 00 ** ?")` 어떻게 테스트할지 공부(베루스)
+
+- FE : 스터디 개설 페이지 개선
+- FE : [스터디 제목 검색 유효성 검사](https://github.com/woowacourse-teams/2022-moamoa/discussions/143)
+- FE : [스터디 생성시 입력값에 대한 유효성 검사](https://github.com/woowacourse-teams/2022-moamoa/discussions/142)
+
+- participant(study_member 테이블) 에 owner(스터디장)은 포함 X
+  - API 변경 X
+  - 기존 요구사항 그대로
+  - Front에서 API 응답으로 주는 owner 를 이용해 스터디장을 보여주기
 
 ## 오늘 할 일
 
 - 백엔드
   - 코드 리뷰, 충돌 해결 및 `devleop` 브랜치에 Merge
 
+- 프론트
+  - 내가 참여한 스터디 목록 페이지 UI 구현
+
+  <img width="726" alt="스크린샷 2022-07-28 11 05 42" src="https://user-images.githubusercontent.com/57028386/181404518-5b78fc7b-8f01-4371-89c0-0123ade00dd8.png">
+
 - 영화감상
-  - [중요] 7시 ??분 굉장히 기대가 되어버리는 `탑건`
+  - [중요] 19:10 ~ 21:30 굉장히 기대가 되어버리는 `탑건`
