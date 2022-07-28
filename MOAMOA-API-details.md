@@ -230,6 +230,34 @@ Content-Length: 47
 
 ## 스터디 후기
 
+### 후기 작성
+**HTTP request**
+
+```js
+POST /api/studies/{study-id}/reviews HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+Authorization: Bearer XXXXXXXX
+
+{
+  "content": "작성할 후기 내용입니다."
+}
+```
+
+**HTTP response**
+
+```js
+HTTP/1.1 201 Created
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Location: /api/studies/{study-id}/reviews/{review-id}
+Content-Type: application/json
+Content-Length: 47
+```
+
 ### 전체 조회
 **HTTP request**
 
