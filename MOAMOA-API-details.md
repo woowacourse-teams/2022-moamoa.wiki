@@ -27,7 +27,7 @@ Content-Length: 47
       "title": "JAVA 스터디",
       "excerpt": "자바를 공부하는 스터디입니다 :D",
       "thumbnail": "image url",
-      "recruitStatus": "open", // open, close
+      "recruitStatus": "OPEN", // OPEN, CLOSE
     }, 
     ...
   ],
@@ -66,7 +66,7 @@ Content-Length: 47
       "title": "JAVA 스터디",
       "excerpt": "자바를 공부하는 스터디입니다 :D",
       "thumbnail": "image url",
-      "recruitStatus": "open", // open, close
+      "recruitStatus": "OPEN", // OPEN, CLOSE
     }, 
     ...
   ],
@@ -105,7 +105,7 @@ Content-Length: 47
       "title": "JAVA 스터디",
       "excerpt": "자바를 공부하는 스터디입니다 :D",
       "thumbnail": "image url",
-      "recruitStatus": "open", // open, close
+      "recruitStatus": "OPEN", // OPEN, CLOSE
     }, 
     ...
   ],
