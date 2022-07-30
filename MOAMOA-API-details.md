@@ -28,6 +28,12 @@ Content-Length: 47
       "excerpt": "자바를 공부하는 스터디입니다 :D",
       "thumbnail": "image url",
       "recruitmentStatus": "RECRUITMENT_START", // RECRUITMENT_START, RECRUITMENT_END
+      "tags": [
+        {
+          "id": 2,
+          "name": "4기"
+        }
+      ]
     }, 
     ...
   ],
@@ -67,6 +73,12 @@ Content-Length: 47
       "excerpt": "자바를 공부하는 스터디입니다 :D",
       "thumbnail": "image url",
       "recruitmentStatus": "RECRUITMENT_START", // RECRUITMENT_START, RECRUITMENT_END
+      "tags": [
+        {
+          "id": 2,
+          "name": "4기"
+        }
+      ]
     }, 
     ...
   ],
@@ -106,6 +118,12 @@ Content-Length: 47
       "excerpt": "자바를 공부하는 스터디입니다 :D",
       "thumbnail": "image url",
       "recruitmentStatus": "RECRUITMENT_START", // RECRUITMENT_START, RECRUITMENT_END
+      "tags": [
+        {
+          "id": 2,
+          "name": "4기"
+        }
+      ]
     }, 
     ...
   ],
