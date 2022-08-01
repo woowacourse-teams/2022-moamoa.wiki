@@ -486,3 +486,32 @@ Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Content-Length: 47
 ```
+
+---
+
+## 스터디에 속해있는지 확인
+
+**HTTP request**
+
+```js
+GET /api/auth/my/role?study-id={study-id} HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+Authorization: Bearer XXXXXXXX
+```
+
+**HTTP response**
+
+```js
+HTTP/1.1 200 Ok
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Content-Type: application/json
+Content-Length: 47
+{
+  role: 'member' // 'member' or 'owner' or 'non-member'
+}
+```
