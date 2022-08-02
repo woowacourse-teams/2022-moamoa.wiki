@@ -414,7 +414,7 @@ Content-Length: 47
 **HTTP request**
 
 ```js
-GET /api/my/studies HTTP/1.1
+GET /api/my/studies HTTP/1.1 `<- 수정 필요`
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
