@@ -305,7 +305,7 @@ Host: localhost:8080
       "content": "짱구론이 운영하는 java스터디 너무 유익했습니다. 감사합니다~~"
     },
   ],
-  "totalResults": 20,
+  "totalCount": 20,
 }
 ```
 
@@ -339,7 +339,7 @@ Host: localhost:8080
     },
     ...6개
   ],
-  "totalResults": 20, // 이거는 전체 review의 개수입니다
+  "totalCount": 20, // 이거는 전체 review의 개수입니다
 }
 ```
 
