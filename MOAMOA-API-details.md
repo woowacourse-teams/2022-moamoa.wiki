@@ -512,6 +512,6 @@ Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Content-Length: 47
 {
-  role: 'member' // 'member' or 'owner' or 'non-member'
+  role: 'MEMBER' // 'MEMBER' or 'OWNER' or 'NON_MEMBER'
 }
 ```
