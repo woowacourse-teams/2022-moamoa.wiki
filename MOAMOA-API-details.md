@@ -494,7 +494,7 @@ Content-Length: 47
 **HTTP request**
 
 ```js
-GET /api/auth/my/role?study-id={study-id} HTTP/1.1
+GET /api/auth/role?study-id={study-id} HTTP/1.1
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
