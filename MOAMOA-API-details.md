@@ -489,12 +489,12 @@ Content-Length: 47
 
 ---
 
-## 스터디에 속해있는지 확인
+## 스터디에서 나의 Role을 확인
 
 **HTTP request**
 
 ```js
-GET /api/auth/role?study-id=3 HTTP/1.1
+GET /api/members/me/role?study-id={studyId} HTTP/1.1
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
