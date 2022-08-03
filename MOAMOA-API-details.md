@@ -515,3 +515,35 @@ Content-Length: 47
   role: 'MEMBER' // 'MEMBER' or 'OWNER' or 'NON_MEMBER'
 }
 ```
+
+---
+
+## 로그인한 사용자 정보 조회
+
+**HTTP request**
+
+```js
+GET /api/members/me HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+Authorization: Bearer XXXXXXXX
+```
+
+**HTTP response**
+
+```js
+HTTP/1.1 200 Ok
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Content-Type: application/json
+Content-Length: 47
+{
+  "id": 20, 
+  "username": "tco0427",
+  "imageUrl": "https://image",
+  "profileUrl": "github.com"
+}
+```
