@@ -15,6 +15,8 @@
 - 공지사항
 - 자료실
 
+## 사용자 스토리
 
+![KakaoTalk_Photo_2022-08-08-14-12-31](https://user-images.githubusercontent.com/57028386/183343987-a4079e1a-cefb-40e5-b686-15615bedf1d5.jpeg)
 
 ---
