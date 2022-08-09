@@ -20,3 +20,19 @@
 ![KakaoTalk_Photo_2022-08-08-14-12-31](https://user-images.githubusercontent.com/57028386/183343987-a4079e1a-cefb-40e5-b686-15615bedf1d5.jpeg)
 
 ---
+
+# 8월 9일 (집중호우로 게더에서 모임)
+
+## 어제 각자 한 일
+
+- 디우 : 레벨3 글쓰기, 기존 OAuth 리마인드, RefreshToken 발급 완료
+- 그린론, 베루스 : 
+- 짱구 : 
+- 태태, 병민 : 
+
+## 오늘 할 일
+
+- 디우 : AccessToken 만료시 RefreshToken 을 이용한 처리 구현
+- 그린론, 베루스 :
+- 짱구 :
+- 태태, 병민 : 
