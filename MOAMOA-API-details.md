@@ -397,5 +397,133 @@ Content-Length: 47
 
 ---
 
+## 링크 모음
+
+### 생성
+
+**HTTP request**
+
+```js
+POST /api/studies/{study-id}/reference-room/links
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+Authorization: Bearer XXXXXXXX
 
 
+{
+  "linkUrl" : "링크 URL",
+  "description" : "간단한 설명"
+}
+
+```
+
+**HTTP response**
+
+```js
+HTTP/1.1 201 Created
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Location: /api/studies/{study-id}/reference-room/links/{link-id}
+Content-Type: application/json
+Content-Length: 47
+Access-Control-Allow-Headers: Location
+```
+
+### 목록 조회
+
+**HTTP request**
+
+```js
+GET /api/studies/{study-id}/reference-room/links?page=0&size=5
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+Authorization: Bearer XXXXXXXX
+```
+
+**HTTP response**
+
+```js
+HTTP/1.1 200 OK
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Content-Type: application/json
+Content-Length: 47
+
+{
+  "links" : [{
+    "id" : 1,
+    "author" : {
+      "id" : 2,
+      "username" : "jaejae-yoo",
+      "imageUrl" : "images/123",
+      "profileUrl" : "https://github.com/user/jaejae-yoo"
+    },
+    "linkUrl" : "링크 URL",
+    "description" : "간단한 설명",
+    "createdDate" : 2022-08-09,
+    "lastModifiedDate" : 2022-08-09,
+  }
+  ...
+  ],
+  "hasNext" : true
+}
+```
+
+### 수정
+
+**HTTP request**
+
+```js
+PUT /api/studies/{study-id}/reference-room/links/{link-id}
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+Authorization: Bearer XXXXXXXX
+
+{
+  "linkUrl" : "링크 URL",
+  "description" : "간단한 설명"
+}
+```
+
+**HTTP response**
+
+```js
+HTTP/1.1 204 No content
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Content-Type: application/json
+Content-Length: 47
+```
+
+### 삭제
+
+**HTTP request**
+
+```js
+DELETE /api/studies/{study-id}/reference-room/links/{link-id}
+Content-Type: application/json
+Accept: application/json
+Content-Length: 35
+Host: localhost:8080
+Authorization: Bearer XXXXXXXX
+```
+
+**HTTP response**
+
+```js
+HTTP/1.1 204 No content
+Vary: Origin
+Vary: Access-Control-Request-Method
+Vary: Access-Control-Request-Headers
+Content-Type: application/json
+Content-Length: 47
+```
