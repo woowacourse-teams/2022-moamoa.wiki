@@ -225,14 +225,14 @@ Content-Length: 47
 
 ---
 
-## 게시글
+## 공지사항
 
 ### 생성
 
 **HTTP request**
 
 ```js
-POST /api/studies/{study-id}/community/articles
+POST /api/studies/{study-id}/notice/articles
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
@@ -241,8 +241,8 @@ Authorization: Bearer XXXXXXXX
 
 
 {
-  "title" : "커뮤니티 글 제목",
-  "content" : "커뮤니티 글 내용"
+  "title" : "공지사항 글 제목",
+  "content" : "공지사항 글 내용"
 }
 
 ```
@@ -254,7 +254,7 @@ HTTP/1.1 201 Created
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
-Location: /api/studies/{study-id}/community/articles/{article-id}
+Location: /api/studies/{study-id}/notice/articles/{article-id}
 Content-Type: application/json
 Content-Length: 47
 Access-Control-Allow-Headers: Location
@@ -265,7 +265,7 @@ Access-Control-Allow-Headers: Location
 **HTTP request**
 
 ```js
-GET /api/studies/{study-id}/community/articles/{article-id}
+GET /api/studies/{study-id}/notice/articles/{article-id}
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
@@ -291,8 +291,8 @@ Content-Length: 47
     "imageUrl" : "images/123",
     "profileUrl" : "https://github.com/user/jaejae-yoo"
   },
-  "title" : "커뮤니티 글 제목",
-  "content" : "커뮤니티 글 내용",
+  "title" : "공지사항 글 제목",
+  "content" : "공지사항 글 내용",
   "createdDate" : 2022-08-09,
   "lastModifiedDate" : 2022-08-09
 }
@@ -303,7 +303,7 @@ Content-Length: 47
 **HTTP request**
 
 ```js
-GET /api/studies/{study-id}/community/articles?page=0&size=5
+GET /api/studies/{study-id}/notice/articles?page=0&size=5
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
@@ -347,7 +347,7 @@ Content-Length: 47
 **HTTP request**
 
 ```js
-PUT /api/studies/{study-id}/community/articles/{article-id}
+PUT /api/studies/{study-id}/notice/articles/{article-id}
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
@@ -355,8 +355,8 @@ Host: localhost:8080
 Authorization: Bearer XXXXXXXX
 
 {
-  "title" : "커뮤니티 글 제목",
-  "content" : "커뮤니티 글 내용"
+  "title" : "공지사항 글 제목",
+  "content" : "공지사항 글 내용"
 }
 ```
 
@@ -376,7 +376,7 @@ Content-Length: 47
 **HTTP request**
 
 ```js
-DELETE /api/studies/{study-id}/community/articles/{article-id}
+DELETE /api/studies/{study-id}/notice/articles/{article-id}
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
@@ -394,4 +394,8 @@ Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Content-Length: 47
 ```
+
+---
+
+
 
