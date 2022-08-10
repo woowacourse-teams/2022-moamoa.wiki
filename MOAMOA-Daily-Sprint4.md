@@ -48,3 +48,24 @@
   - accessToken이 만료되었다는 응답이 왔을 때 refreshToken과 함께 accessToken을 발급 요청한다
   - 새로운 accessToken을 발급받으면 accessToken을 클라이언트에 저장하고, 기존에 요청했던 리소스를 다시 fetch
   - refreshToken도 만료되었다는 응답이 오면 저장되어 있는 accessToken을 제거하고 로그아웃
+
+---
+
+# 8월 10일
+
+## 어제 한 일 공유
+- Refresh Token 마감인줄 알았는데, 좀 더 작업할게 있네...ㅠ
+  - 실제로 테스트한 번 해보고 싶음
+- 린론 베루스 : 커뮤니티 & 공지사항 생성 부분 진행하다가 검증 못한 부분 있음
+- 짱구 : 스터디원을 위한 링크모음 C, U, D 구현 완료 (Soft DELETE로 삭제 구현하였음)
+- 태태 : Refresh Token 로직 구현
+  - [Refresh Token 쿠키](https://brorica.tistory.com/entry/localhost%EC%97%90%EC%84%9C-httpOnly-cookie-%EC%83%9D%EC%84%B1)
+- 병민 : 최적화 진행 (빌드 속도 5배)
+
+## 오늘 할 일 공유
+
+- 짱구 : 스터디원을 위한 링크모음 R 구현
+- 린론 베루스 : C 부분 완성, 나머지 RUD 구현 진행
+- 디우 : Refresh Token 마무리 하기, 시간 되면 Flyway 적용하기
+- 병민 : 공지사항 UI 구현 시작
+- 태태 : Refresh Token 마무리 및 배포 확인, 짱구와 API 수정 얘기 할 예정
