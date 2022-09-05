@@ -37,6 +37,9 @@
   - `모집 완료`된 상태에서 수정하면 `모집중`으로 바뀌는 버그
   - 모집 인원이 차고 한명이 탈퇴해도 계속 `모집 완료`인 버그
 
+- 로그인 QA 진행
+  - AccessToken Session -> Local Storage
+
 - 백엔드 리팩터링
   1. auth githubId -> memberId
   2. Review 작성 -> studyroom 패키지 이동
