@@ -34,15 +34,15 @@
   - 공지사항 글이 많아지면 이전 작성한 글이 사라짐 (페이징처리)
 
 - 스터디 수정 QA 진행
-  - `모집 완료`된 상태에서 수정하면 `모집중`으로 바뀌는 버그
-  - 모집 인원이 차고 한명이 탈퇴해도 계속 `모집 완료`인 버그
+  - `모집 완료`된 상태에서 수정하면 `모집중`으로 바뀌는 버그 (린론)
+  - 모집 인원이 차고 한명이 탈퇴해도 계속 `모집 완료`인 버그 (린론)
 
 - 로그인 QA 진행
   - AccessToken Session -> Local Storage
 
 - 백엔드 리팩터링
-  1. auth githubId -> memberId
-  2. Review 작성 -> studyroom 패키지 이동
-  3. ReferenceRoom(링크 공유) 패키지도 studyroom 패키지로 이동
+  1. auth githubId -> memberId (디우)
+  2. Review 작성 -> studyroom 패키지 이동 (짱구)
+  3. ReferenceRoom(링크 공유) 패키지도 studyroom 패키지로 이동 (루스루스베)
 
 - 이번주 앞서 발견된 버그 수정 (Back & Front)
