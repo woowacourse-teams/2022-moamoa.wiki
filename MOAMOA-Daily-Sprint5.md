@@ -35,3 +35,10 @@
 
 - 스터디 수정 QA 진행
   - `모집 완료`된 상태에서 수정하면 `모집중`으로 바뀌는 버그
+
+- 백엔드 리팩터링
+  1. auth githubId -> memberId
+  2. Review 작성 -> studyroom 패키지 이동
+  3. ReferenceRoom(링크 공유) 패키지도 studyroom 패키지로 이동
+
+- 이번주 앞서 발견된 버그 수정 (Back & Front)
