@@ -1,3 +1,6 @@
+# [모아모아 API 명세서](https://api.dev.moamoa.space/docs/index.html)
+
+
 ## 참여한 스터디 목록 조회
 
 **HTTP request**
