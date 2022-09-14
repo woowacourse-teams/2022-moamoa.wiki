@@ -64,7 +64,7 @@
 
 - 백엔드 계획(19일까지)
   
-    - member + tag(그린론), study(디우), studyroom(community + notice(베루스), review + link(짱구))
+    - member + tag(그린론), study(디우), studyroom(community + notice(베루스), review + link(짱구)) -> 인덱스 테스트는 dev에서 진행
     - 임시 저장 - 게시글(베루스)
     - 부하 테스트 관련 자료 정리 및 테스트(그린론)
     - 스터디 강퇴 기능, 이미지 또는 알림 자료 조사(짱구)
