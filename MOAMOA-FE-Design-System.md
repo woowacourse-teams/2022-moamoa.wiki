@@ -16,6 +16,9 @@ ex) columns, columnGap, rows, rowGap 등
 
 Flex와 Grid는 mediaQuery속성을 객체로 받습니다.
 
+## Wrapper Component
+`const Wrapper = (children, width, height, padding, margin, border ... 등의 다양한 props) => <div>{children}</div>`;
+
 # Common Components
 
 공통 컴포넌트는 자주 사용될것들로 지정합니다.  
