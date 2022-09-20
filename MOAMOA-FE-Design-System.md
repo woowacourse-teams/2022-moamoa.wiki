@@ -113,6 +113,8 @@ const RemoveButton = ({ children, onClick }: RemoveButtonProps) => styled.button
   }
 `;
 ```
+# Sizing
+2px 단위로 작성합니다.  
 
 # 참고
 
