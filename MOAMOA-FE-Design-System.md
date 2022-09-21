@@ -39,8 +39,10 @@ export type StudyListProps = {
   onRemoveButtonClick: React.MouseEventHandler<HTMLButtonElement>;
 };
 
-// Component는 화살표 함수로 표현한다
-// React.FC<Props>로 타입을 명시한다
+// Component는 화살표 함수로 표현하고, React.FC<Props>로 타입을 명시합니다
+// - return type을 더 쉽게 강제할 수 있기 때문입니다
+// - PropsWithChildren을 쓰지 않은 이유는, children이 optional로 고정되어 있기 때문입니다
+//   반면 React.FC는 개발자가 사용시에 직접 컨트롤 할 수 있어 더 안정적입니다
 const StudyList: React.FC<StudyListProps> = ({
   children,
   variant,
@@ -64,7 +66,7 @@ export default StudyList;
 
 // styled component는 component에 같이 둡니다.
 // 응집성 + 캡슐화를 위해서 필요합니다.
-// 응집성 -> 위에서 바로 사용하는 컴포넌트들을 바로 아래쪽에 둔다.
+// 응집성 -> 위에서 바로 사용하는 컴포넌트들을 바로 아래쪽에 둡니다.
 // 캡슐화 -> 이 컴포넌트에서만 사용하는 하위컴포넌트(Self, StudyList, AddStudyButton ..)들은 외부에 노출하지 않습니다.
 // Self를 다른 컴포넌트에서 상속받아 사용하고 싶다면, (사용하는쪽에서 이곳의) Component를 import해서 상속 받으면 됩니다.
 // 가장 바깥 컴포넌트는 Self로 명명합니다.
