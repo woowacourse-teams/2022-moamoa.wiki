@@ -131,7 +131,8 @@ const OpenButton = ({ children, onClick }: RemoveButtonProps) => () => {
 2022-09-22  
 위 방식은 문제가 있습니다. 매 랜더링마다 컴포넌트가 새로 생성되고 re-mount까지 됩니다.  
 그래서 아래와 같이 사용해야 합니다.
-```
+
+```tsx
 const OpenButton = ({ children, onClick }: RemoveButtonProps) => () => {
   const style = css`
   transition: opacity ease 0.3s;
