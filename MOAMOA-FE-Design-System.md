@@ -114,7 +114,19 @@ const RemoveButton = ({ children, onClick }: RemoveButtonProps) => styled.button
     opacity: 0.8;
   }
 `;
+
+// Button Props의 기본 props를 넣어주면서 추가적인 CSS를 넣어주는 경우
+const OpenButton = ({ children, onClick }: RemoveButtonProps) => () => {
+  const Component = () => <Button onClick={onClick} width={100}>{children}</Button>;
+  return styled(Component)`
+    transition: opacity ease 0.3s;
+    hover: {
+      opacity: 0.8;
+    }
+ `;
+};
 ```
+
 # Sizing
 2px 단위로 작성합니다.  
 
