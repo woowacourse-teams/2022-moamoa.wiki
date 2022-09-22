@@ -128,6 +128,23 @@ const OpenButton = ({ children, onClick }: RemoveButtonProps) => () => {
 };
 ```
 
+2022-09-22  
+위 방식은 문제가 있습니다. 매 랜더링마다 컴포넌트가 새로 생성되고 re-mount까지 됩니다.  
+그래서 아래와 같이 사용해야 합니다.
+```
+const OpenButton = ({ children, onClick }: RemoveButtonProps) => () => {
+  const style = css`
+  transition: opacity ease 0.3s;
+    hover: {
+      opacity: 0.8;
+    }
+  `;
+
+  return <Button css={style} onClick={onClick} width={100}>{children}</Button>;
+};
+```
+이렇게 하면 className을 줘야한다는 단점이 있지만, 현재 상황에서는 최선으로 보입니다.  
+
 # Sizing
 2px 단위로 작성합니다.  
 
