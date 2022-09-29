@@ -48,6 +48,10 @@
 
 <img width="561" alt="스크린샷 2022-09-29 10 27 43" src="https://user-images.githubusercontent.com/57028386/192917848-7fc82975-6d80-409a-80e6-24b7f3cfd05c.png">
 
+- 1,000만명이 사용해도 서비스할 수 있또록 팀의 인프라 아키텍쳐 개선 방향을 고민한다.
+  - scale out 할 수 있도록 로드 밸런싱 등 고민
+  - DB 마이그레이션 (dev & prod DB 분리)
+
 - Sprint6 해야 할 목록
   - 임시 저장
   - 스터디 강제퇴장 기능
