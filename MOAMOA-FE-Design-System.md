@@ -209,9 +209,6 @@ const Button: React.FC<ButtonProps> = ({ children, type = 'button', disabled, on
 };
 ```
 
-# Sizing
-2px 단위로 작성합니다.  
-
 # 참고
 
 - [Orbit](https://orbit.kiwi/getting-started/)
