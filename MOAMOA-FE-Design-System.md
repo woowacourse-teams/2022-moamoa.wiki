@@ -30,6 +30,7 @@ Flex와 Grid는 mediaQuery속성을 객체로 받습니다.
 
 ```tsx
 import Button from '@components/button';
+import UnorderedList from '@components/unorderd-list';
 
 // Props를 맨 위에 둡니다
 export type StudyListProps = {
@@ -40,9 +41,7 @@ export type StudyListProps = {
 };
 
 // Component는 화살표 함수로 표현하고, React.FC<Props>로 타입을 명시합니다
-// - return type을 더 쉽게 강제할 수 있기 때문입니다
-// - PropsWithChildren을 쓰지 않은 이유는, children이 optional로 고정되어 있기 때문입니다
-//   반면 React.FC는 개발자가 사용시에 직접 컨트롤 할 수 있어 더 안정적입니다
+// - return type을 더 쉽게 강제할 수 있습니다
 const StudyList: React.FC<StudyListProps> = ({
   children,
   variant,
@@ -64,87 +63,134 @@ const StudyList: React.FC<StudyListProps> = ({
 
 export default StudyList;
 
-// styled component는 component에 같이 둡니다.
-// 응집성 + 캡슐화를 위해서 필요합니다.
-// 응집성 -> 위에서 바로 사용하는 컴포넌트들을 바로 아래쪽에 둡니다.
-// 캡슐화 -> 이 컴포넌트에서만 사용하는 하위컴포넌트(Self, StudyList, AddStudyButton ..)들은 외부에 노출하지 않습니다.
+// styled component는 component에 같이 둡니다. 왜냐하면
+// 1. 응집성 -> 위에서 바로 사용하는 컴포넌트들을 바로 아래쪽에 둠으로써 아주 약간이지만 응집성을 높입니다.
+// 2. 캡슐화 -> 이 컴포넌트에서만 사용하는 하위컴포넌트(Self, StudyList, AddStudyButton ..)들은 외부에 노출하지 않습니다.
+// 3. styled 파일을 따로 만들면, VSC에서 검색할때 조금 불편합니다.
+
 // Self를 다른 컴포넌트에서 상속받아 사용하고 싶다면, (사용하는쪽에서 이곳의) Component를 import해서 상속 받으면 됩니다.
 // 가장 바깥 컴포넌트는 Self로 명명합니다.
 // 원래라면 S.StudyList라고 하는데 S를 빼고 싶은데 빼면 컴포넌트와 이름이 같아지기 때문에 Self로 명명했습니다.
 const Self = styled.div`
   ${({ theme }) => css`
-    padding: ${theme.s10}; // 사이즈는 2px단위로 입력하기 때문에 theme을 활용합니다
-    max-width: ${theme.s250};
-    border: ${theme.s1} solid ${theme.color.black}; // color도 theme에서 가져옵니다
+    padding: 10px;
+    max-width: 500px;
+    border: 2px solid ${theme.color.black}; // color는 theme에 정의한 color를 사용합니다
   `}
 `;
 
-const List = styled.ul`
-  ${({ theme }) => css`
-    padding: ${theme.s5};
-    margin-bottom: ${theme.s10};
-  `}
-`;
+type ListProps = {
+  theme: Theme;
+  children: React.ReactNode;
+};
+const List: React.FC<ListProps> = ({ theme, children }) => (
+  // custom props는 허용된 css property만 넣을 수 있습니다.
+  // css props를 사용하게 되면 아무거나 넣을 수 있기 때문에 디자인을 강제할 수 없게됩니다.
+  <UnorderedList custom={{ marginBottom: '20px', backgroundColor: theme.colors.green }}>{children}</UnorderedList>
+);
 
-const Item = styled.li`
-  ${({ theme }) => css`
-    padding: ${theme.s2};
-    border-bottom: ${theme.s1};
-  `}
-`;
+type ItemProps = {
+  theme: Theme;
+  children: React.ReactNode;
+};
+const Item: React.FC<ItemProps> = ({ theme, children }) => (
+  <UnorderedList.Item custom={{ padding: '4px' }}>{children}</UnorderedList.Item>
+);
 
 type AddButtonProps = {
   children: React.ReactNode;
   onClick: React.MouseEventHandler<HTMLButtonElement>;
 };
 
-type RemoveButtonProps = AddButtonProps;
-
 // 공통 컴포넌트는 이렇게 도메인에 대한 정보를 입혀서 활용합니다.
-const AddButton = ({ children, onClick }: AddButtonProps) => (
-  <Button width={100} height={50}>
+const AddButton = ({ children, onClick: handleClick }: AddButtonProps) => (
+  <Button custom={{ transition: 'opacity ease 0.3s', hover: { opacity: 0.8 } }} variant="primary" onClick={handleClick}>
     {children}
   </Button>
 );
 
-// Button Props가 못받는 특수한 경우들은 상속을 받아 사용합니다
-const RemoveButton = ({ children, onClick }: RemoveButtonProps) => styled.button(Button)`
-  transition: opacity ease 0.3s;
-  hover: {
-    opacity: 0.8;
-  }
-`;
+type RemoveButtonProps = AddButtonProps;
 
-// Button Props의 기본 props를 넣어주면서 추가적인 CSS를 넣어주는 경우
-const OpenButton = ({ children, onClick }: RemoveButtonProps) => () => {
-  const Component = () => <Button onClick={onClick} width={100}>{children}</Button>;
-  const Styled = styled(Component)`
-    transition: opacity ease 0.3s;
-    hover: {
-      opacity: 0.8;
-    }
- `;
-  return <Styled />;
-};
+const RemoveButton = ({ children, onClick: handleClick }: RemoveButtonProps) => (
+  <Button custom={{ transition: 'opacity ease 0.3s', hover: { opacity: 0.8 } }} variant="danger" onClick={handleClick}>
+    {children}
+  </Button>
+);
 ```
 
-2022-09-22  
-위 방식은 문제가 있습니다. 매 랜더링마다 컴포넌트가 새로 생성되고 re-mount까지 됩니다.  
-그래서 아래와 같이 사용해야 합니다.
+## custom props ?? 
+custom prop은 해당 컴포넌트의 핵심이 아닌 스타일을 넣을때 사용합니다.  
+단!! 아무 스타일이나 넣는것이 아니라, 컴포넌트가 허용한 스타일만 넣을 수 있도록 설정할 수 있습니다.  
 
-```tsx
-const OpenButton = ({ children, onClick }: RemoveButtonProps) => () => {
-  const style = css`
-  transition: opacity ease 0.3s;
-    hover: {
-      opacity: 0.8;
+```typescript
+import { css } from '@emotion/react';
+import { type CSSProperties as OriginalCSSProperties } from '@emotion/serialize';
+
+import { BreakPoint, BreakpointsFor, mqDown } from '@styles/responsive';
+
+type KeyOfOriginalCSSProperties = keyof OriginalCSSProperties;
+
+export type PickAllowedCSSProperties<CSSProperties extends KeyOfOriginalCSSProperties> = Pick<
+  OriginalCSSProperties,
+  CSSProperties
+>;
+
+export type CSSPropertyWithValue<AllowedCSSProperties extends KeyOfOriginalCSSProperties> = {
+  [K in keyof PickAllowedCSSProperties<AllowedCSSProperties>]: OriginalCSSProperties[K];
+};
+
+export type ResponsiveCSSPropertyWithValue<AllowedCSSProperties extends KeyOfOriginalCSSProperties> = BreakpointsFor<
+  CSSPropertyWithValue<AllowedCSSProperties>
+>;
+
+export type CustomCSS<AllowedCSSProperties extends KeyOfOriginalCSSProperties> =
+  CSSPropertyWithValue<AllowedCSSProperties> & { responsive?: ResponsiveCSSPropertyWithValue<AllowedCSSProperties> };
+
+export const getResponsiveStyle = <AllowedCSSProperties extends KeyOfOriginalCSSProperties>(
+  breakPoint: BreakPoint,
+  styleObject: CSSPropertyWithValue<AllowedCSSProperties>,
+) => {
+  return css`
+    ${mqDown(breakPoint)} {
+      ${styleObject}
     }
   `;
+};
 
-  return <Button css={style} onClick={onClick} width={100}>{children}</Button>;
+export const resolveCustomCSS = <AllowedCSSProperties extends KeyOfOriginalCSSProperties>(
+  custom?: CustomCSS<AllowedCSSProperties>,
+) => {
+  if (!custom) return css``;
+  const { responsive, ...defaultStyle } = custom;
+
+  if (responsive) {
+    const { xs, sm, md, lg, xl, xxl, xxxl } = responsive;
+    const xsStyle = xs && getResponsiveStyle<AllowedCSSProperties>('xs', xs);
+    const smStyle = sm && getResponsiveStyle<AllowedCSSProperties>('sm', sm);
+    const mdStyle = md && getResponsiveStyle<AllowedCSSProperties>('md', md);
+    const lgStyle = lg && getResponsiveStyle<AllowedCSSProperties>('lg', lg);
+    const xlStyle = xl && getResponsiveStyle<AllowedCSSProperties>('xl', xl);
+    const xxlStyle = xxl && getResponsiveStyle<AllowedCSSProperties>('xxl', xxl);
+    const xxxlStyle = xxxl && getResponsiveStyle<AllowedCSSProperties>('xxxl', xxxl);
+
+    return css`
+      ${defaultStyle}
+      // 우선순위가 중요합니다!! xxxl -> xs 순으로 놓아야 합니다
+      ${xxxlStyle}
+      ${xxlStyle}
+      ${xlStyle}
+      ${lgStyle}
+      ${mdStyle}
+      ${smStyle}
+      ${xsStyle}
+    `;
+  }
+
+  return css`
+    ${defaultStyle}
+  `;
 };
 ```
-이렇게 하면 className을 줘야한다는 단점이 있지만, 현재 상황에서는 최선으로 보입니다.  
 
 # Sizing
 2px 단위로 작성합니다.  
