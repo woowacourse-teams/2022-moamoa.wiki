@@ -210,14 +210,20 @@ const Button: React.FC<ButtonProps> = ({ children, type = 'button', disabled, on
 ```
 ## 공원의 피드백
 - 컴포넌트의 본질이 되는 속성은 주관적이다
-- 이 디자인 시스템을 모르는 사람이 와도 잘 쓸 수 있을까? => 어떤 컴포넌트에는 fontSize가 본질적인 속성이고, 어떤거는 custom에 넣어야 한다. 왜 이것은 본질이고, 저것은 아닌지 코드만 보고 판단하기 어렵다. 다시말해서 납득안될 수도 있다.
+- 이 디자인 시스템을 모르는 사람이 와도 잘 쓸 수 있을까? => 어떤 컴포넌트에는 fontSize가 본질적인 속성이고, 어떤 것은 custom에 넣어야 한다. 왜 이것은 본질이고, 저것은 아닌지 코드만 보고 판단하기 어렵다. 다시 말해서 납득 안 될 수도 있다.
 
 ### 병민의 생각
 - Storybook에 설명을 넣으면 되지 않을까?
-- 너무 자유를 주는것보다는 좋을것 같다! 
-- 주관이 많이 들어가는건 맞다!
+- 너무 자유를 주는 것보다는 좋을 것 같다! 
+- 주관이 많이 들어가는 건 맞다!
+
+### 태태 생각
+- '모아모아' 프로젝트를 위한 디자인시스템이므로 주관적인 건 당연하다.
+- 그러나, 팀원 간에도 의견 차이가 있을 수 있으므로 커스텀할 필요 없는 '기본 속성'에 대해 다시 한 번 이야기를 나누는 게 좋을 것 같다.
 
 # 참고
-
 - [Orbit](https://orbit.kiwi/getting-started/)
 - [Adobe React Spectrum](https://react-spectrum.adobe.com/react-spectrum/layout.html)
+
+### 디스커션
+- [discussion#366](https://github.com/woowacourse-teams/2022-moamoa/discussions/366)
