@@ -104,15 +104,14 @@ type AddButtonProps = {
 
 // 공통 컴포넌트는 이렇게 도메인에 대한 정보를 입혀서 활용합니다.
 const AddButton = ({ children, onClick: handleClick }: AddButtonProps) => (
-  <Button custom={{ transition: 'opacity ease 0.3s', hover: { opacity: 0.8 } }} variant="primary" onClick={handleClick}>
+  <Button custom={{ marginBottom: '20px' }} variant="primary" onClick={handleClick}>
     {children}
   </Button>
 );
 
 type RemoveButtonProps = AddButtonProps;
-
 const RemoveButton = ({ children, onClick: handleClick }: RemoveButtonProps) => (
-  <Button custom={{ transition: 'opacity ease 0.3s', hover: { opacity: 0.8 } }} variant="danger" onClick={handleClick}>
+  <Button custom={{ marginBottom: '30px' }} variant="danger" onClick={handleClick}>
     {children}
   </Button>
 );
@@ -189,6 +188,24 @@ export const resolveCustomCSS = <AllowedCSSProperties extends KeyOfOriginalCSSPr
   return css`
     ${defaultStyle}
   `;
+};
+```
+
+### Button 컴포넌트는 이렇게 생겼습니다
+```tsx
+type ButtonProps = {
+  children: React.ReactNode;
+  type: 'submit' | 'button';
+  fluid?: boolean;
+  disabled?: boolean;
+  onClick?: React.MouseEventHandler<HTMLButtonElement>;
+  custom?: CustomCSS<'marginBottom'>;
+};
+
+const Button: React.FC<ButtonProps> = ({ children, type = 'button', disabled, onClick, custom }) => {
+  <button css={resolveCustomCSS(custom)} disabled={disabled} type={type} onClick={onClick}>
+    {children}
+  </button>;
 };
 ```
 
