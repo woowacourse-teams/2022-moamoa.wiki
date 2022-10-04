@@ -118,7 +118,7 @@ const RemoveButton = ({ children, onClick: handleClick }: RemoveButtonProps) => 
 );
 ```
 
-## custom props ?? 
+## custom props
 custom prop은 해당 컴포넌트의 핵심이 아닌 스타일을 넣을때 사용합니다.  
 단!! 아무 스타일이나 넣는것이 아니라, 컴포넌트가 허용한 스타일만 넣을 수 있도록 설정할 수 있습니다.  
 
