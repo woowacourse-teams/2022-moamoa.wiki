@@ -238,12 +238,12 @@ Content-Length: 47
 
 ---
 
-### 특정 스터디에 포함된 목록 조회
+### 커뮤니티 임시저장 게시글 전체 목록 조회
 
 **HTTP request**
 
 ```js
-GET /api/studies/{study-id}/community/draft-articles
+GET /api/draft/community/articles
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
@@ -266,17 +266,29 @@ Content-Length: 47
     "id" : 5,
     "title" : "자바 게시글 제목4",
     "createdDate" : "2022-09-02",
-    "lastModifiedDate" : "2022-09-02"
+    "lastModifiedDate" : "2022-09-02",
+    "study": {
+      "id": 1,
+      "title": "자바 스터디"
+    },
   }, {
     "id" : 4,
     "title" : "자바 게시글 제목3",
     "createdDate" : "2022-09-02",
-    "lastModifiedDate" : "2022-09-02"
+    "lastModifiedDate" : "2022-09-02",
+    "study": {
+      "id": 1,
+      "title": "자바 스터디"
+    },
   }, {
     "id" : 3,
     "title" : "자바 게시글 제목2",
     "createdDate" : "2022-09-02",
-    "lastModifiedDate" : "2022-09-02"
+    "lastModifiedDate" : "2022-09-02",
+    "study": {
+      "id": 2,
+      "title": "자바 스터디2"
+    },
   } ],
   "currentPage" : 0,
   "lastPage" : 1,
@@ -291,7 +303,7 @@ Content-Length: 47
 **HTTP request**
 
 ```js
-GET /api/studies/{study-id}/community/draft-articles/23
+GET /api/studies/{study-id}/community/draft-articles/{draft-article-id}
 Content-Type: application/json
 Accept: application/json
 Content-Length: 35
