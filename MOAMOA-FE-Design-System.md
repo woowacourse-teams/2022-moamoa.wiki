@@ -1,36 +1,22 @@
-모아모아의 디자인 시스템을 정립합니다.  
+모아모아의 컴포넌트 구조 및 스타일링에 대한 컨벤션입니다.  
 
-# Layout Components
+## 폴더/컴포넌트 구조 및 배치
+- 무거운 컴포넌트들은 분리한다
+  - 카드, 리스트, 폼 등
+- 가벼운 컴포넌트들은 내부에 놓는다
+  - 분리하면 폴더가 지저분해지기 때문입니다.
+- 스타일 컴포넌트는 내부에 놓는다
+  - 파일로 분리하면 S.Component 혹은 Styled.Component 이런 prefix가 필요한데, 이 부분이 가독성을 해치기 때문입니다.
+- 공통 컴포넌트는 src/components/@shared에 배치합니다.
+  - 공통 컴포넌트에는 도메인 정보가 없어야 합니다.
+- 페이지간에 중복 사용되는 컴포넌트 중
+  - 도메인이 같은 컴포넌트는 src/components에 배치합니다.
+  - 도메인이 다른 경우에는 공통 컴포넌트로 분리할 수 있는지 점검하고, 그럴 수 없다면 중복을 허용합니다.
 
-## Flex
-
-flex와 관련된 props를 받습니다.  
-ex) alignItems, justifyContens 등
-
-## Grid
-
-grid와 관련된 props를 받습니다.  
-ex) columns, columnGap, rows, rowGap 등
-
-## Responsive
-
-Flex와 Grid는 mediaQuery속성을 객체로 받습니다.
-
-# Wrapper Component
-`const Wrapper = (children, width, height, padding, margin, border ... 등의 다양한 props) => <div>{children}</div>`;
-
-# Common Components
-
-공통 컴포넌트는 자주 사용될것들로 지정합니다.  
-컴포넌트 개발시 props만 잘 주면 다른곳에서도 쓸 수 있을것 같을때 공통 컴포넌트로 승격시킵니다.
-
-# Component Structure
-
-예를들어 컴포넌트는 아래와 같이 작성합니다.
-
+### 예시
 ```tsx
-import Button from '@components/button';
-import UnorderedList from '@components/unorderd-list';
+import Button from '@shared/button';
+import List from '@shared/list';
 
 // Props를 맨 위에 둡니다
 export type StudyListProps = {
@@ -51,9 +37,9 @@ const StudyList: React.FC<StudyListProps> = ({
   return (
     <Self>
       <List>
-        <Item>리팩토링 스터디</Item>
-        <Item>프론트 스터디</Item>
-        <Item>자바 스터디</Item>
+        <List.Item>리팩토링 스터디</List.Item>
+        <List.Item>프론트 스터디</List.Item>
+        <List.Item>자바 스터디</List.Item>
       </List>
       <AddButton onClick={handleAddButtonClick}>추가하기</AddButton>
       <RemoveButton onClick={handleRemoveButtonClick}>삭제하기</RemoveButton>
@@ -68,9 +54,7 @@ export default StudyList;
 // 2. 캡슐화 -> 이 컴포넌트에서만 사용하는 하위컴포넌트(Self, StudyList, AddStudyButton ..)들은 외부에 노출하지 않습니다.
 // 3. styled 파일을 따로 만들면, VSC에서 검색할때 조금 불편합니다.
 
-// Self를 다른 컴포넌트에서 상속받아 사용하고 싶다면, (사용하는쪽에서 이곳의) Component를 import해서 상속 받으면 됩니다.
 // 가장 바깥 컴포넌트는 Self로 명명합니다.
-// 원래라면 S.StudyList라고 하는데 S를 빼고 싶은데 빼면 컴포넌트와 이름이 같아지기 때문에 Self로 명명했습니다.
 const Self = styled.div`
   ${({ theme }) => css`
     padding: 10px;
@@ -79,119 +63,33 @@ const Self = styled.div`
   `}
 `;
 
-type ListProps = {
-  theme: Theme;
-  children: React.ReactNode;
-};
-const List: React.FC<ListProps> = ({ theme, children }) => (
-  // custom props는 허용된 css property만 넣을 수 있습니다.
-  // css props를 사용하게 되면 아무거나 넣을 수 있기 때문에 디자인을 강제할 수 없게됩니다.
-  <UnorderedList custom={{ marginBottom: '20px', backgroundColor: theme.colors.green }}>{children}</UnorderedList>
-);
-
-type ItemProps = {
-  theme: Theme;
-  children: React.ReactNode;
-};
-const Item: React.FC<ItemProps> = ({ theme, children }) => (
-  <UnorderedList.Item custom={{ padding: '4px' }}>{children}</UnorderedList.Item>
-);
-
+// 공통 컴포넌트는 이렇게 도메인에 대한 정보를 입혀서 활용합니다.
 type AddButtonProps = {
   children: React.ReactNode;
   onClick: React.MouseEventHandler<HTMLButtonElement>;
 };
-
-// 공통 컴포넌트는 이렇게 도메인에 대한 정보를 입혀서 활용합니다.
 const AddButton = ({ children, onClick: handleClick }: AddButtonProps) => (
-  <Button custom={{ marginBottom: '20px' }} variant="primary" onClick={handleClick}>
+  <Button variant="primary" onClick={handleClick}>
     {children}
   </Button>
 );
 
 type RemoveButtonProps = AddButtonProps;
 const RemoveButton = ({ children, onClick: handleClick }: RemoveButtonProps) => (
-  <Button custom={{ marginBottom: '30px' }} variant="danger" onClick={handleClick}>
+  <Button variant="danger" onClick={handleClick}>
     {children}
   </Button>
 );
 ```
 
-## custom props
-custom prop은 해당 컴포넌트의 핵심이 아닌 스타일을 넣을때 사용합니다.  
-단!! 아무 스타일이나 넣는것이 아니라, 컴포넌트가 허용한 스타일만 넣을 수 있도록 설정할 수 있습니다.  
+## 스타일링
+- props에 대한 제어를 위해 가급적 styled component를 사용하지 않습니다.
+  - styled와 일반 컴포넌트를 구별할 필요가 없어집니다.
+- 공통 컴포넌트들은 custom-css를 활용해 제한된 스타일만 넣을 수 있도록 강제합니다.
 
-```typescript
-import { css } from '@emotion/react';
-import { type CSSProperties as OriginalCSSProperties } from '@emotion/serialize';
+### custom-css
+공통 컴포넌트에 들어갈 수 있는 css속성들을 제한합니다. 자유를 제한해 스타일의 일관성을 지키기 위함입니다.  
 
-import { BreakPoint, BreakpointsFor, mqDown } from '@styles/responsive';
-
-type KeyOfOriginalCSSProperties = keyof OriginalCSSProperties;
-
-export type PickAllowedCSSProperties<CSSProperties extends KeyOfOriginalCSSProperties> = Pick<
-  OriginalCSSProperties,
-  CSSProperties
->;
-
-export type CSSPropertyWithValue<AllowedCSSProperties extends KeyOfOriginalCSSProperties> = {
-  [K in keyof PickAllowedCSSProperties<AllowedCSSProperties>]: OriginalCSSProperties[K];
-};
-
-export type ResponsiveCSSPropertyWithValue<AllowedCSSProperties extends KeyOfOriginalCSSProperties> = BreakpointsFor<
-  CSSPropertyWithValue<AllowedCSSProperties>
->;
-
-export type CustomCSS<AllowedCSSProperties extends KeyOfOriginalCSSProperties> =
-  CSSPropertyWithValue<AllowedCSSProperties> & { responsive?: ResponsiveCSSPropertyWithValue<AllowedCSSProperties> };
-
-export const getResponsiveStyle = <AllowedCSSProperties extends KeyOfOriginalCSSProperties>(
-  breakPoint: BreakPoint,
-  styleObject: CSSPropertyWithValue<AllowedCSSProperties>,
-) => {
-  return css`
-    ${mqDown(breakPoint)} {
-      ${styleObject}
-    }
-  `;
-};
-
-export const resolveCustomCSS = <AllowedCSSProperties extends KeyOfOriginalCSSProperties>(
-  custom?: CustomCSS<AllowedCSSProperties>,
-) => {
-  if (!custom) return css``;
-  const { responsive, ...defaultStyle } = custom;
-
-  if (responsive) {
-    const { xs, sm, md, lg, xl, xxl, xxxl } = responsive;
-    const xsStyle = xs && getResponsiveStyle<AllowedCSSProperties>('xs', xs);
-    const smStyle = sm && getResponsiveStyle<AllowedCSSProperties>('sm', sm);
-    const mdStyle = md && getResponsiveStyle<AllowedCSSProperties>('md', md);
-    const lgStyle = lg && getResponsiveStyle<AllowedCSSProperties>('lg', lg);
-    const xlStyle = xl && getResponsiveStyle<AllowedCSSProperties>('xl', xl);
-    const xxlStyle = xxl && getResponsiveStyle<AllowedCSSProperties>('xxl', xxl);
-    const xxxlStyle = xxxl && getResponsiveStyle<AllowedCSSProperties>('xxxl', xxxl);
-
-    return css`
-      ${defaultStyle}
-      // 우선순위가 중요합니다!! xxxl -> xs 순으로 놓아야 합니다
-      ${xxxlStyle}
-      ${xxlStyle}
-      ${xlStyle}
-      ${lgStyle}
-      ${mdStyle}
-      ${smStyle}
-      ${xsStyle}
-    `;
-  }
-
-  return css`
-    ${defaultStyle}
-  `;
-};
-```
-
-### Button 컴포넌트는 이렇게 생겼습니다
 ```tsx
 type ButtonProps = {
   children: React.ReactNode;
@@ -208,7 +106,55 @@ const Button: React.FC<ButtonProps> = ({ children, type = 'button', disabled, on
   </button>;
 };
 ```
-## 공원의 피드백
+
+custom-css에 대한 구현부는 [여기](https://github.com/woowacourse-teams/2022-moamoa/blob/main/frontend/src/styles/custom-css.ts)서 확인하실 수 있습니다.
+
+
+## Layout Component
+[Flex](https://github.com/woowacourse-teams/2022-moamoa/blob/main/frontend/src/components/%40shared/flex/Flex.tsx) 컴포넌트를 레이아웃에 활용 합니다.
+
+## jsx 가독성 높이기
+### 스타일 정보 숨기기
+jsx에 가능한 스타일 정보는 보여주지 않습니다. 그래야 역할/기능이 더 잘 드러나기 때문입니다.  
+
+예를들어
+
+```tsx
+<Button type="button" variant="secondary" custom={{marginBottom: '10px'}} onClick={handleAddButtonClick}>
+  추가하기
+</Button>
+
+vs
+
+<AddButton onClick={handleAddButtonClick} /> 
+```
+
+가급적 전자보다 후자를 애용합니다. 다시말해서 가능한 도메인을 입히고 스타일 정보를 숨깁니다.
+이렇게 하면 해당 컴포넌트를 사용하는 쪽에서 어떤 버튼인지 한눈에 파악하기가 쉬워집니다.
+
+### 조건적 렌더링
+조건적 렌더링은 즉시실행 함수를 활용합니다.
+함수로 빼는것보다 응집성이 높고,  
+삼항연산자로 하는것보다 가독성이 좋기 때문입니다.
+```tsx
+return (
+  <Card backgroundColor={theme.colors.white} shadow custom={{ padding: '40px', gap: '8px' }}>
+    <Card.Heading custom={{ fontSize: 'xl', marginBottom: '10px' }}>
+      {(() => {
+        if (isRegistered) return <AlreadyRegistered />;
+        if (!isOpen) return <Closed />;
+        if (!enrollmentEndDate) return <Open />;
+        return <EnrollmentEndDate theme={theme} enrollmentEndDate={enrollmentEndDate} />;
+      })()}
+    </Card.Heading>
+    <Card.Content custom={{ fontSize: 'lg' }}>
+      ...
+    </Card.Content>
+  </Card>
+);
+```
+
+## custom-css에 대한 공원의 피드백
 - 컴포넌트의 본질이 되는 속성은 주관적이다
 - 이 디자인 시스템을 모르는 사람이 와도 잘 쓸 수 있을까? => 어떤 컴포넌트에는 fontSize가 본질적인 속성이고, 어떤 것은 custom에 넣어야 한다. 왜 이것은 본질이고, 저것은 아닌지 코드만 보고 판단하기 어렵다. 다시 말해서 납득 안 될 수도 있다.
 
@@ -227,3 +173,6 @@ const Button: React.FC<ButtonProps> = ({ children, type = 'button', disabled, on
 
 ### 디스커션
 - [discussion#366](https://github.com/woowacourse-teams/2022-moamoa/discussions/366)
+
+
+현재도 꾸준히 더 좋은 구조를 찾기위해 노력중입니다.  
